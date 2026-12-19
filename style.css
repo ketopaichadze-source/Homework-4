@@ -1,0 +1,65 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #B068E9;
+}
+
+.card {
+    border: 1px solid black;
+    width: 700px;
+    height: 500px;
+    border-radius: 20px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 60px;
+    margin: 80px auto;
+
+}
+
+.faq-box {
+    padding: 20px;
+}
+
+.question {
+    color: black;
+    font-size: large;
+    font-weight: bold;
+    border-bottom: 1px solid #E8E8EA;
+    padding: 20px 0;
+    
+}
+
+
+
+
+.question::after {
+    display: inline-block;
+    content: "";
+    width: 15px;
+    height: 15px;
+    background-image: url("./images/arrowdown.png");
+    background-repeat: no-repeat;
+
+}
+
+.answer {
+    color: #787887;
+    display: none;
+    font-size: 16px;
+    font-weight: normal;
+    padding: 20px 0;
+}
+
+.question:hover .answer {
+    display: block;
+}
+
+
+
+.question:hover::after{
+    background-image: url("./images/arrowup.png");
+}
