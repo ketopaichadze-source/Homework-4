@@ -6,62 +6,83 @@
 
 body {
     background-color: #B068E9;
+    
 }
 h1{
     text-align: center;
+    font-size: 32px;
+    color: #1E1F36;
+    margin-bottom: 25px;
 }
 .card {
-    border: 1px solid black;
-    width: 700px;
-    height: 500px;
+  
+    max-width: 900px;
+    min-height: 500px;
     border-radius: 20px;
-    margin: 0 auto;
     background-color: white;
-    padding: 60px;
-    margin: 80px auto;
+    padding: 60px 20px;
+    margin: 0 auto;
 
 }
 
 .faq-box {
-    padding: 20px;
+    max-width: 375px;
+    padding: 0 20px;
+    margin: 0 auto;
 }
 
 .question {
-    color: black;
-    font-size: large;
-    font-weight: bold;
     border-bottom: 1px solid #E8E8EA;
-    padding: 20px 0;
-    
+    padding: 15px 0;
+    cursor: pointer;
+  
 }
 
+.question-title{
+   display: inline-block;
+   width: 90%;
+   color: black;
+   font-size: 14px;
+   font-weight: 700;
 
 
+}
 
-.question::after {
+.question-title::after{
     display: inline-block;
     content: "";
-    width: 15px;
-    height: 15px;
+    width: 12px;
+    height: 8px;
+    margin-left: 10px;
     background-image: url("./images/arrowdown.png");
     background-repeat: no-repeat;
-
+    background-position: center;
+    background-size: contain;
 }
+
+
+
 
 .answer {
     color: #787887;
     display: none;
-    font-size: 16px;
-    font-weight: normal;
-    padding: 15px 0;
+    font-size: 12px;
+    font-weight: 400;
+    padding: 12px;
+    padding-right: 15px;
 }
 
-.question:hover .answer {
+.question:hover .question-title {
+    color: #1E1F36;
+    font-weight: 700;
+}
+
+.question:hover .answer{
     display: block;
+
 }
 
 
-
-.question:hover::after{
+.question:hover .question-title::after{
     background-image: url("./images/arrowup.png");
 }
